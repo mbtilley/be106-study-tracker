@@ -38,10 +38,10 @@ has placeholders. The factory accepts development, testing or production.
 
 ```sh
 flask --app study_tracker:create_app run --host 127.0.0.1 --port 5003
-curl -i http://127.0.0.1:5003/
+curl -i http://127.0.0.1:5003/health
 ```
 
-The root route responds with the service name. Port 5003 avoids macOS's
+The health endpoint returns HTTP 200 and `{"status":"ok"}`. The root route responds with the service name. Port 5003 avoids macOS's
 common port 5000 conflict. Use another free port if needed.
 
 ## Database migrations
