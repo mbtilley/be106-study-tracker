@@ -9,7 +9,7 @@ signed-in learner will manage their own sessions.
 Requires Python 3.10+ and Git.
 
 ```sh
-git clone https://github.com/mbtilley/be106-study-tracker.git
+git clone --branch unit-1 https://github.com/mbtilley/be106-study-tracker.git
 cd be106-study-tracker
 python3 -m venv .venv
 source .venv/bin/activate
